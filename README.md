@@ -1,5 +1,5 @@
-# Pix-Tales
-# Pix-Tales - Text-to-Video Generator 🎬
+
+# Pix-Tales - Text-to-Video Generator
 
 *"Turn your text into videos with AI in just a few clicks!"*
 
